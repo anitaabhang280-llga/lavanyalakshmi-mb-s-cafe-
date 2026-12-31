@@ -1,0 +1,6 @@
+{
+  "name": "MB's Cafe Chakan",
+  "description": "Warm Hospitality, Cheesy Pizzas & Signature Cold Coffee at Aditya Vardhan, Manik Chowk, Chakan, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

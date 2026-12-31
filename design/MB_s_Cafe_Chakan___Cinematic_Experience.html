@@ -1,0 +1,1424 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MB&#39;s Cafe Chakan — Warm Hospitality, Cheesy Pizzas &amp; Signature Cold Coffee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f7da59be2e7500ef===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'walnut-brown': '#704B32',
+        'on-walnut-brown': '#FFFFFF',
+        'warm-cream': '#F6F0E6',
+        'on-warm-cream': '#30241E',
+        'cafe-orange': '#E65B32',
+        'on-cafe-orange': '#1D1B16',
+        'cta-orange': '#B83C16',
+        'on-cta-orange': '#FFFFFF',
+        'teal-blue': '#27899A',
+        'on-teal-blue': '#141414',
+        'espresso': '#30241E',
+        'on-espresso': '#F6F0E6',
+        'golden-amber': '#D5A34C',
+        'on-golden-amber': '#281900',
+        'surface': '#F6F0E6',
+        'on-surface': '#30241E',
+        'surface-container-lowest': '#FFFBFF',
+        'surface-container-low': '#F1DFD5',
+        'surface-container': '#E8E2D8',
+        'surface-container-high': '#D7C2B9',
+        'on-surface-variant': '#52443D',
+        'outline': '#82746C',
+        'outline-variant': '#D4C3BA',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1C8293',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'marathi-title': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'marathi-body': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro-hover': '220ms',
+        'tab-switch': '320ms',
+        'section-reveal': '700ms',
+        'hero-sequence': '900ms',
+        'image-zoom': '650ms',
+      },
+      transitionDelay: {
+        'micro-hover': '0ms',
+        'tab-switch': '0ms',
+        'section-reveal': '0ms',
+        'hero-sequence': '150ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'tab-switch': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'section-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-sequence': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    body {
+      font-family: "DM Sans", "Noto Sans Devanagari", sans-serif;
+    }
+    .font-marathi {
+      font-family: "Noto Sans Devanagari", "Poppins", sans-serif;
+    }
+
+    /* Cinematic Hero Sequence (GPU transform & opacity only) */
+    @keyframes heroBgReveal {
+      from { opacity: 0; transform: scale(1.09); }
+      to { opacity: 1; transform: scale(1.02); }
+    }
+    @keyframes heroKenBurns {
+      0% { transform: scale(1.02) translate3d(0, 0, 0); }
+      50% { transform: scale(1.08) translate3d(-1.2%, -0.8%, 0); }
+      100% { transform: scale(1.02) translate3d(0, 0, 0); }
+    }
+    @keyframes heroUpReveal {
+      from { opacity: 0; transform: translate3d(0, 24px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes softFloat {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -10px, 0); }
+    }
+    @keyframes softFloatReverse {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(8px, 10px, 0); }
+    }
+    @keyframes scrollCueBob {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.75; }
+      50% { transform: translate3d(0, 6px, 0); opacity: 1; }
+    }
+    @keyframes whatsappRing {
+      0% { transform: scale(1); opacity: 0.55; }
+      75%, 100% { transform: scale(1.38); opacity: 0; }
+    }
+
+    .hero-bg-anim {
+      animation:
+        heroBgReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards,
+        heroKenBurns 22s ease-in-out 0.9s infinite;
+      will-change: transform;
+    }
+    .hero-logo-anim {
+      opacity: 0;
+      animation: heroUpReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards;
+    }
+    .hero-title-anim {
+      opacity: 0;
+      animation: heroUpReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
+    }
+    .hero-sub-anim {
+      opacity: 0;
+      animation: heroUpReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+    }
+    .hero-cta-anim {
+      opacity: 0;
+      animation: heroUpReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.82s forwards;
+    }
+    .hero-orb-float {
+      animation: softFloat 7s ease-in-out infinite;
+    }
+    .hero-orb-float-reverse {
+      animation: softFloatReverse 9s ease-in-out infinite;
+    }
+    .scroll-cue {
+      animation: scrollCueBob 2.4s ease-in-out infinite;
+    }
+
+    /* Scroll Progress Bar & Header Elevation */
+    .scroll-progress-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #D5A34C 0%, #E65B32 100%);
+      transform: scaleX(var(--scroll-progress, 0));
+      transform-origin: left center;
+      transition: transform 60ms linear;
+      pointer-events: none;
+    }
+    #site-header.is-scrolled {
+      background-color: rgba(48, 36, 30, 0.96);
+      box-shadow: 0 10px 30px -10px rgba(20, 14, 10, 0.45);
+    }
+
+    /* Scroll-based Reveal System (visible by default for static canvas, animates smoothly on scroll) */
+    @keyframes sectionSettle {
+      from { opacity: 0.25; transform: translate3d(0, 22px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    .reveal-section.is-visible {
+      animation: sectionSettle 680ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .reveal-stagger.is-visible > * {
+      animation: sectionSettle 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .reveal-stagger.is-visible > *:nth-child(1) { animation-delay: 40ms; }
+    .reveal-stagger.is-visible > *:nth-child(2) { animation-delay: 120ms; }
+    .reveal-stagger.is-visible > *:nth-child(3) { animation-delay: 200ms; }
+    .reveal-stagger.is-visible > *:nth-child(4) { animation-delay: 280ms; }
+    .reveal-stagger.is-visible > *:nth-child(5) { animation-delay: 360ms; }
+    .reveal-stagger.is-visible > *:nth-child(6) { animation-delay: 440ms; }
+
+    /* Nav underline animation */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      background-color: #E65B32;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    /* Menu panel & staggered item entrance */
+    @keyframes panelFadeIn {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes menuItemCascade {
+      from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.985); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    .panel-animate {
+      animation: panelFadeIn 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .panel-animate .grid > * {
+      animation: menuItemCascade 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .panel-animate .grid > *:nth-child(1) { animation-delay: 20ms; }
+    .panel-animate .grid > *:nth-child(2) { animation-delay: 55ms; }
+    .panel-animate .grid > *:nth-child(3) { animation-delay: 90ms; }
+    .panel-animate .grid > *:nth-child(4) { animation-delay: 125ms; }
+    .panel-animate .grid > *:nth-child(5) { animation-delay: 160ms; }
+    .panel-animate .grid > *:nth-child(6) { animation-delay: 195ms; }
+    .panel-animate .grid > *:nth-child(7) { animation-delay: 230ms; }
+    .panel-animate .grid > *:nth-child(8) { animation-delay: 265ms; }
+    .panel-animate .grid > *:nth-child(9) { animation-delay: 300ms; }
+    .panel-animate .grid > *:nth-child(10) { animation-delay: 335ms; }
+
+    /* Photo Sheen Sweep on Hover */
+    .photo-sheen {
+      position: relative;
+    }
+    .photo-sheen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 30%, rgba(255, 251, 255, 0.18) 50%, transparent 70%);
+      transform: translate3d(-110%, 0, 0);
+      transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .photo-sheen:hover::after {
+      transform: translate3d(110%, 0, 0);
+    }
+
+    /* Mobile Drawer Slide */
+    @keyframes drawerSlide {
+      from { opacity: 0; transform: translate3d(0, -10px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    #mobile-menu-drawer:not([hidden]) {
+      animation: drawerSlide 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Review active highlight pop */
+    @keyframes reviewHighlight {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.02) translate3d(0, -4px, 0); }
+      100% { transform: scale(1) translate3d(0, -2px, 0); }
+    }
+    .review-card.is-highlighted {
+      animation: reviewHighlight 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Floating WhatsApp gentle pulse ring */
+    .whatsapp-pulse::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 2px solid #27899A;
+      animation: whatsappRing 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      pointer-events: none;
+    }
+
+    /* Hamburger to Close animation */
+    .hamburger-line {
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+      transform-origin: center;
+    }
+    .menu-open .hamburger-line-1 {
+      transform: translateY(6px) rotate(45deg);
+    }
+    .menu-open .hamburger-line-2 {
+      opacity: 0;
+      transform: scaleX(0.4);
+    }
+    .menu-open .hamburger-line-3 {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+
+    /* Respect OS Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-bg-anim,
+      .hero-logo-anim,
+      .hero-title-anim,
+      .hero-sub-anim,
+      .hero-cta-anim,
+      .hero-orb-float,
+      .hero-orb-float-reverse,
+      .scroll-cue,
+      .panel-animate,
+      .panel-animate .grid > *,
+      .review-card.is-highlighted,
+      .whatsapp-pulse::before {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reveal-section,
+      .reveal-stagger > * {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: opacity 200ms ease !important;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-cafe-orange/20 selection:text-espresso overflow-x-hidden">
+
+  <!-- Sticky Navigation -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-tab-switch ease-tab-switch bg-espresso/85 text-on-espresso backdrop-blur-md border-b border-on-espresso/10">
+    <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#hero" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-amber rounded-full pr-2">
+        <!-- MB's Cafe Circular Emblem -->
+        <span class="w-10 h-10 rounded-full bg-surface-container-lowest border-2 border-walnut-brown flex flex-col items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+          <span class="font-headline font-bold text-cafe-orange leading-none text-xs tracking-tight">MB&#39;s</span>
+          <span class="font-marathi text-espresso leading-none text-[8px] font-semibold">— कॅफे —</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md leading-tight text-on-espresso">MB&#39;s Cafe</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-golden-amber leading-none">Chakan, Pune</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+        <a href="#about" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">About</a>
+        <a href="#menu" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">Menu</a>
+        <a href="#ambience" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">Ambience</a>
+        <a href="#celebrations" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">Celebrations</a>
+        <a href="#reviews" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">Reviews</a>
+        <a href="#contact" class="nav-link font-label text-label-lg text-on-espresso/90 hover:text-on-espresso transition-colors duration-micro-hover">Visit Us</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- COMPONENT: button-primary -->
+        <a href="#reserve" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-cta-orange text-on-cta-orange font-label text-label-lg shadow-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-golden-amber">
+          <span data-design-text-token="label-lg">Reserve a Table</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-drawer" aria-label="Toggle navigation menu" class="lg:hidden inline-flex flex-col items-center justify-center w-11 h-11 rounded-full bg-on-espresso/10 text-on-espresso gap-1.5 transition-colors duration-micro-hover hover:bg-on-espresso/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-golden-amber">
+          <span class="hamburger-line hamburger-line-1 w-5 h-0.5 bg-current rounded-full"></span>
+          <span class="hamburger-line hamburger-line-2 w-5 h-0.5 bg-current rounded-full"></span>
+          <span class="hamburger-line hamburger-line-3 w-5 h-0.5 bg-current rounded-full"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu-drawer" hidden class="lg:hidden bg-espresso border-t border-on-espresso/10 px-6 py-5">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-4">
+        <a href="#about" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">About MB&#39;s Cafe</a>
+        <a href="#menu" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">Food &amp; Drink Menu</a>
+        <a href="#ambience" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">Café Ambience</a>
+        <a href="#celebrations" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">Celebrations</a>
+        <a href="#reviews" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">Customer Reviews</a>
+        <a href="#contact" class="mobile-nav-link font-label text-label-lg text-on-espresso py-1">Contact &amp; Location</a>
+        <a href="#reserve" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-5 py-3 rounded-full bg-cta-orange text-on-cta-orange font-label text-label-lg">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+
+    <!-- 1. CINEMATIC HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-16 overflow-hidden bg-espresso text-on-espresso">
+      <!-- Real MB's Cafe Exterior Photo Wall Background -->
+      <div class="absolute inset-0 overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_qtt3S33QRM_FIvubYiiNLU7t9_W7BHzcflvTq-fEc09E9BDeAXCGCMSZZtgwD0TOkeytAKmLvvyWXW-0Vc5HnHKU9uPFI2Y9fkpRv_IS2r2_SK_4sqeRdj9Kl-YZEhTGiA9jzeVao_14h-dGKTRvpeQMUh_-wrLI6b6sXkjImNEmOx6OI2K8TadxNdC_Lh4vY14hGW494wmMSicziNqRQUpiXwWrTOlduJmL7hIUy_JnyjViaknu8Z2aV7I" alt="MB&#39;s Cafe Chakan illuminated entrance and signature food photo wall" class="hero-bg-anim w-full h-full object-cover object-center opacity-45" data-stitch-original-src="42973b24cda8abe5===../../images/hero_exterior_wall.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/90 to-espresso/65"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/30 to-espresso/60"></div>
+      </div>
+
+      <!-- Subtle decorative ambient glows -->
+      <div aria-hidden="true" class="hero-orb-float pointer-events-none absolute -right-24 top-1/4 w-96 h-96 rounded-full bg-golden-amber/10 blur-3xl"></div>
+      <div aria-hidden="true" class="hero-orb-float-reverse pointer-events-none absolute -left-24 bottom-10 w-80 h-80 rounded-full bg-cafe-orange/10 blur-3xl"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+        <div class="max-w-2xl flex flex-col gap-6">
+          <!-- Hero Logo Reveal -->
+          <div class="hero-logo-anim inline-flex items-center gap-3 self-start px-4 py-2 rounded-full bg-espresso/90 border border-on-espresso/20 backdrop-blur-sm">
+            <span class="w-8 h-8 rounded-full bg-surface-container-lowest border border-walnut-brown flex flex-col items-center justify-center shrink-0" aria-hidden="true">
+              <span class="font-headline font-bold text-cafe-orange leading-none text-[9px]">MB&#39;s</span>
+              <span class="font-marathi text-espresso leading-none text-[6px] font-semibold">कॅफे</span>
+            </span>
+            <span data-design-text-token="label-lg" class="font-marathi text-label-lg text-golden-amber">चाकण मधील आवडतं कॅफे • Manik Chowk</span>
+          </div>
+
+          <!-- Main Headline Reveal -->
+          <h1 class="hero-title-anim font-display text-display-lg-mobile md:text-display-lg text-on-espresso text-balance">
+            Warm Hospitality, Cheesy Pizzas &amp; Signature Cold Coffee.
+          </h1>
+
+          <!-- Supporting Text Fade-In -->
+          <p class="hero-sub-anim font-body text-body-lg text-on-espresso max-w-prose text-pretty">
+            Step into illuminated warm arches, turquoise seating, and freshly baked flavours at MB&#39;s Cafe Chakan—crafted for everyday hangouts, family dinners, and birthday celebrations.
+          </p>
+
+          <!-- CTA Buttons Upward Reveal -->
+          <div class="hero-cta-anim flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-cta-orange text-on-cta-orange font-label text-label-lg shadow-lg transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-golden-amber">
+              <span data-design-text-token="label-lg">Explore Our Menu</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+            </a>
+
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#reserve" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-on-espresso/10 text-on-espresso border border-on-espresso/25 font-label text-label-lg backdrop-blur-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-0.5 hover:bg-on-espresso/20 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-golden-amber">
+              <span class="material-symbols-outlined text-title-lg text-golden-amber" aria-hidden="true">event_seat</span>
+              <span data-design-text-token="label-lg">Reserve a Table</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Cue -->
+      <a href="#about" aria-label="Scroll to Our Story" class="scroll-cue hidden sm:inline-flex items-center gap-1.5 absolute bottom-6 left-1/2 -translate-x-1/2 z-10 px-3 py-1.5 rounded-full text-on-espresso/80 hover:text-golden-amber font-label text-label-sm transition-colors">
+        <span>Scroll to explore</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">keyboard_arrow_down</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT MB'S CAFE -->
+    <section id="about" class="py-16 lg:py-24 bg-surface text-on-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-5">
+            <div class="group relative rounded-xl overflow-hidden shadow-md border border-outline-variant/60 aspect-[3/4] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrALHyUwuf51x1LS13UTo1Zl2shvFFLrq0OCS9mKZHaN9s6fZwb135zoBF5-gQWK6k-ASO996xHuJNS3ieEJ3S8s84L0sBJT5wsHQruXeZyXNWxnYKbMH1UOSIAZYnGEcU0D_W_QJpTGbsJyGwEcf1X8dD8gJH0p194s3x893C1QQaRPd5wnv41039QOGzQzIGjCYsVbwCClhmorWF1gyhBbvmyDKyqOgJpP3n-Ke4SM_XKTouuVdIVGNtZT7kfN" alt="MB&#39;s Cafe Chakan storefront with orange 3D signage and celebration arch" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="b3081bb1f9b8ae1b===../../images/cafe_facade_signage.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Our Story • आमची ओळख</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+              A Contemporary Neighbourhood Café in the Heart of Chakan
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Located at Aditya Vardhan, Manik Chowk, MB&#39;s Cafe brings together rich espresso-toned warmth, playful turquoise seating, and a menu made for sharing. Whether it&#39;s a thick cold coffee after college, an 8-inch cheesy paneer pizza with friends, or a surprise birthday dinner, every table is set for memorable moments.
+            </p>
+            <p data-design-text-token="marathi-body" class="font-marathi text-marathi-body text-walnut-brown bg-surface-container-low/70 border border-outline-variant/60 rounded-lg px-5 py-3.5">
+              “MB&#39;s मध्ये आलात आणि पिझ्झा नाही खाल्लात तर कसं चालेल..??” — चाकण मधील सर्वात जास्त चीज़ी पिझ्झा आणि स्पेशल कोल्ड कॉफी.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2 reveal-stagger">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4">
+                <p data-design-text-token="title-lg" class="font-headline text-title-lg text-walnut-brown">8-Inch Pizzas</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Loaded mozzarella &amp; half-half combos</p>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4">
+                <p data-design-text-token="title-lg" class="font-headline text-title-lg text-walnut-brown">Thick Cold Coffee</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Our signature Chakan favourite</p>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 col-span-2 sm:col-span-1">
+                <p data-design-text-token="title-lg" class="font-headline text-title-lg text-walnut-brown">Celebrations</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Birthday arches &amp; group dining</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOOD & DRINK MENU -->
+    <section id="menu" class="py-16 lg:py-24 bg-surface-container-low/50 text-on-surface border-y border-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Approved Café Menu</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Freshly Made to Order
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+            Switch categories to browse our 8-inch pizzas, burgers, grill sandwiches, momos, cold coffees, mastani, and value combos.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="reveal-section">
+          <div role="tablist" aria-label="Food and drink menu categories" class="flex flex-wrap items-center gap-2 border-b border-outline-variant pb-4 mb-8">
+            <button role="tab" id="tab-pizzas" aria-selected="true" aria-controls="panel-pizzas" tabindex="0" class="menu-tab px-5 py-2.5 rounded-full bg-walnut-brown text-on-walnut-brown font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch">
+              <span data-design-text-token="label-lg">Pizzas (8&#34;)</span>
+            </button>
+            <button role="tab" id="tab-half" aria-selected="false" aria-controls="panel-half" tabindex="-1" class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch hover:bg-surface-container">
+              <span data-design-text-token="label-lg">Half-Half &amp; Pav Bhaji</span>
+            </button>
+            <button role="tab" id="tab-burgers" aria-selected="false" aria-controls="panel-burgers" tabindex="-1" class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch hover:bg-surface-container">
+              <span data-design-text-token="label-lg">Burgers &amp; Sandwiches</span>
+            </button>
+            <button role="tab" id="tab-fries" aria-selected="false" aria-controls="panel-fries" tabindex="-1" class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch hover:bg-surface-container">
+              <span data-design-text-token="label-lg">Fries &amp; Momos</span>
+            </button>
+            <button role="tab" id="tab-drinks" aria-selected="false" aria-controls="panel-drinks" tabindex="-1" class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch hover:bg-surface-container">
+              <span data-design-text-token="label-lg">Coffee &amp; Mocktails</span>
+            </button>
+            <button role="tab" id="tab-combos" aria-selected="false" aria-controls="panel-combos" tabindex="-1" class="menu-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60 font-label text-label-lg transition-colors duration-tab-switch ease-tab-switch hover:bg-surface-container">
+              <span data-design-text-token="label-lg">Shakes, Mastani &amp; Combos</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Pizzas -->
+          <div role="tabpanel" id="panel-pizzas" aria-labelledby="tab-pizzas" tabindex="0" class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">व्हेजी चीज़ी पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Veggie Cheesy)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Full of mozzarella, liquid cheese &amp; all veggies</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹250</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर पेरी पेरी पिझ्झा <span class="font-body text-body-md text-cta-orange">(Spicy)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Peri peri sauce, mozzarella, paneer, onion, capsicum, jalapeno</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹230</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर तंदूरी पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Smoky)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Tandoori sauce, mozzarella, paneer, onion, capsicum, olive</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹230</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर मखनी पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Paneer Makhani)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Makhani sauce, mozzarella, paneer, onion, capsicum</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹230</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">व्हेजी पॅराडाइज पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Veggie Paradise)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Plain sauce, mozzarella, tomato, onion, capsicum, corn, olive</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹230</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मेक्सिकन स्पाइसी पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Mexican Spicy)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Classic &amp; peri peri sauce, mozzarella, jalapeno, onion, capsicum</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹200</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">अमेरिकन कॉर्न पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(American Corn)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Plain sauce, mozzarella, American corn, olive</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹190</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">फार्महाउस पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Farmhouse)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Plain sauce, mozzarella, tomato, onion, capsicum</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹170</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">फ्रेश वेजीज पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Fresh Veggies)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Plain sauce, mozzarella, onion, capsicum</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹150</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4 transition-transform duration-micro-hover hover:-translate-y-0.5 hover:border-walnut-brown">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">प्लेन मार्गरीटा पिझ्झा <span class="font-body text-body-md text-on-surface-variant">(Plain Margherita)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Plain sauce with mozzarella • Extra cheese +₹40</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹130</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Half-Half & Pav Bhaji -->
+          <div role="tabpanel" id="panel-half" aria-labelledby="tab-half" tabindex="0" hidden class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">हाफ पनीर + हाफ पॅराडाइज पिझ्झा</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Combo of paneer pizza and veggies paradise pizza (8 inch)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹220</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">हाफ पनीर + हाफ कॉर्न पिझ्झा</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Combo of paneer pizza and American corn pizza (8 inch)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹210</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">हाफ पनीर + हाफ मार्गरीटा पिझ्झा</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Combo of paneer pizza and margherita pizza (8 inch)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹190</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">हाफ पॅराडाइज + हाफ मार्गरीटा पिझ्झा</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Combo of veggies paradise &amp; margherita pizza (8 inch)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹180</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">हाफ कॉर्न + हाफ मार्गरीटा पिझ्झा</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Combo of American corn &amp; margherita pizza (8 inch)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹170</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">बटर पावभाजी <span class="font-body text-body-md text-on-surface-variant">(Special Butter Pav Bhaji)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Rich butter-tossed bhaji served with toasted pav</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर भुर्जी पावभाजी <span class="font-body text-body-md text-on-surface-variant">(Paneer Bhurji Pav Bhaji)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Spiced paneer bhurji paired with special pav bhaji</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹120</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Burgers & Grill Sandwiches -->
+          <div role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" tabindex="0" hidden class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">डबल प्याटी चीज़ बर्गर <span class="font-body text-body-md text-on-surface-variant">(Double Patty Cheese)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Double tikki and cheese salad</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹140</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर क्लासिक बर्गर <span class="font-body text-body-md text-on-surface-variant">(Paneer Classic)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Classic paneer with sauce and salad</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹110</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मॅक स्पाइसी बर्गर <span class="font-body text-body-md text-on-surface-variant">(Mac Spicy)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Spicy patty and salad with spicy sauces</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹110</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">कॉर्न बर्गर / मिक्स वेज बर्गर</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Corn with salad &amp; sauces (₹100) • Regular Mix Veg (₹90)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹90–₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मिक्स वेज सॅण्डवीच <span class="font-body text-body-md text-on-surface-variant">(3-Bread Grill)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Mix veg patty, veggies, chutney &amp; mayo</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹140</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर तंदूरी ग्रील सॅण्डवीच</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Tandoori sauce, paneer &amp; veggies</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">क्लब / स्पाइसी क्लब ग्रील सॅण्डवीच</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Classic Club (₹90) • Spicy Club with spicy chutney &amp; mayo (₹100)</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹90–₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">चॉकलेट ग्रील सॅण्डवीच</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Both layers full of rich chocolate • Corn Sandwich ₹90</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹110</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Fries & Momos -->
+          <div role="tabpanel" id="panel-fries" aria-labelledby="tab-fries" tabindex="0" hidden class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">फ्राइज बाऊल <span class="font-body text-body-md text-on-surface-variant">(Loaded Fries Bowl)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Crispy golden fries bowl • Add cheese +₹35</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹140</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पेरीपेरी / चाट फ्रेंच फ्राइज</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Peri Peri or tangy Chaat masala • Salted Fries ₹90</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">पनीर कुरकुरे मोमो <span class="font-body text-body-md text-on-surface-variant">(Crispy Fry)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Crunchy spiced paneer momos with red &amp; mayo dips</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹130</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">व्हेज कुरकुरे मोमो <span class="font-body text-body-md text-on-surface-variant">(Crispy Fry)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Golden crispy veg momos • Regular Paneer ₹120 / Veg ₹100</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹110</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 5: Coffee & Mocktails -->
+          <div role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">थिक कोल्ड कॉफी <span class="font-body text-body-md text-cta-orange">(Speciality)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Our signature thick cold coffee • Crush / Ice Cream ₹80</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹60</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">कीटकॅट कोल्ड कॉफी <span class="font-body text-body-md text-on-surface-variant">(KitKat Cold Coffee)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Blended with KitKat crunch and chocolate drizzle</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">क्लासिक / स्ट्राँग हॉट कॉफी</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Classic or Strong Hot Coffee (₹30) • Black ₹20 • Green Tea ₹35</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹20–₹35</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मॉकटेल <span class="font-body text-body-md text-on-surface-variant">(Refreshing Mocktails)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Blue Curacao, Mojito, Green Apple, Watermelon Coolers, Spicy Peru</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹90</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 6: Milkshakes, Mastani & Combos -->
+          <div role="tabpanel" id="panel-combos" aria-labelledby="tab-combos" tabindex="0" hidden class="menu-panel panel-animate">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मिल्कशेक <span class="font-body text-body-md text-on-surface-variant">(Thick Milkshakes)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Mango, Butterscotch, Chocolate, Vanilla, Strawberry (₹90) • Oreo ₹100</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹90–₹100</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">मस्तानी <span class="font-body text-body-md text-on-surface-variant">(Pune Special Mastani)</span></h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Mango, Butterscotch, Chocolate, Vanilla, Strawberry, Pista</p>
+                </div>
+                <span class="font-title text-title-md text-walnut-brown tabular-nums shrink-0">₹120</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">कॉम्बो १: चीझ पिझ्झा + स्पायसी फ्राइज + २ कोल्ड कॉफी</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Special Combo Offer (was ₹470)</p>
+                </div>
+                <span class="font-title text-title-md text-cta-orange tabular-nums shrink-0">₹419</span>
+              </div>
+              <div class="rounded-lg bg-surface-container-lowest border border-outline-variant/60 p-4 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-marathi text-marathi-title text-on-surface">कॉम्बो २: फार्महाउस पिझ्झा + क्रिस्पी बर्गर + चाट फ्राइज</h3>
+                  <p class="font-body text-body-md text-on-surface-variant">Special Combo Offer (was ₹360) • Combo 3 ₹349 • Combo 4 ₹369</p>
+                </div>
+                <span class="font-title text-title-md text-cta-orange tabular-nums shrink-0">₹309</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. POPULAR FAVOURITES (EDITORIAL FOOD PHOTOGRAPHY) -->
+    <section id="favourites" class="py-16 lg:py-24 bg-surface text-on-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section flex flex-col gap-2 mb-10">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Popular Favourites</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+            Straight From Our Kitchen
+          </h2>
+        </div>
+
+        <div class="reveal-stagger grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group rounded-xl bg-surface-container-lowest border border-outline-variant/60 overflow-hidden shadow-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-1 flex flex-col">
+            <div class="overflow-hidden aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZ0zYZWuq-v-5DncwpISMh3-9G-HCBFD14222dTmB0BTyDBs65p3uezkYNDbz2QIRwwNFlIXW-CPn2jR4m1wpJmC6Z7cfhaNLpVsUoUl-M9QkgzXbNlmUV3uBneXbtaQtwE8FOznzHT0WE8T_Es1qvpKq0ey69gcIoiRWwpAj2YRWkg__vuHxkRohGX4x3uxz2xJflCxIPFQ4vZkVvsG4G04b3W9AzvCslWGnd4N_Kf19MNY05DyQRlwL-hg" alt="Freshly baked Paneer and Jalapeno Pizzas on wooden paddles" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="a1810745c807a2bd===../../images/food_paneer_pizza.jpg">
+            </div>
+            <div class="p-6 flex flex-col gap-2 flex-1">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Paneer Peri Peri Pizza</h3>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-walnut-brown tabular-nums">₹230</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Served hot on walnut paddles with spiced paneer cubes, jalapenos, and bubbling mozzarella.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group rounded-xl bg-surface-container-lowest border border-outline-variant/60 overflow-hidden shadow-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-1 flex flex-col">
+            <div class="overflow-hidden aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFfB8JZwl7N2ow4pgtTjH3Tpg9kLbFvuPdF4WxPcYE3sW_4hJvIlGOur-uyE7T61q9u1LWkyt293A1Y6pFoD5Nt1GiMzeI31PQv5omFQPb1O57Otk4H_c3UAPjTjqtr3phAC-ZkqSC25vYnX8sNE5IuqEP4ve2Bjfh0iiJFlpsP0y2lMsSqjuTiDHff8guu5scaqmffv-kTWIzQxwVIyA9Knu6ZhBIUoY_VSGAMSJepcMOXDRMWMFMJ48ENbIKCFY" alt="Two tall glasses of whipped cream Cold Coffee on MB&#39;s Cafe menu" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="fec6cbce58f3b968===../../images/food_cold_coffee_logo.jpg">
+            </div>
+            <div class="p-6 flex flex-col gap-2 flex-1">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Signature Cold Coffee</h3>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-walnut-brown tabular-nums">₹60–₹100</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Velvety thick cold coffee topped with chocolate drizzle—available in Thick, Crush, Ice Cream &amp; KitKat.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group rounded-xl bg-surface-container-lowest border border-outline-variant/60 overflow-hidden shadow-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-1 flex flex-col">
+            <div class="overflow-hidden aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzPqAUNbcitzaKTldNkxHUSqRgfScvYQxFeIeEXr8hGUQ26yLPiY-pfFLXhsNxrsasm9dIuzx3g0RhgwEy9rmZSxTWsZHDG4Q0v9gk5_XSfkv1fqqNR32JldaPr6ct_29ZRM0S-FIvC3RY8mPpJuVppC5cCvDnuLLhfeXepZBdNVoJJUQkeAiZiEVdJzU0HDBTxRup6FUPP_lkVnJ6DHGOsSHdnCviWLGkZHlpTwjQWwdkAjcOx4JqLc3w" alt="Veggie Paradise Pizza with olives, sweet corn, and melted cheese" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="4f2afa4010a401f6===../../images/food_olive_pizza.jpg">
+            </div>
+            <div class="p-6 flex flex-col gap-2 flex-1">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Veggie Cheesy &amp; Paradise</h3>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-walnut-brown tabular-nums">₹230–₹250</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Generous mozzarella &amp; liquid cheese with black olives, golden sweet corn, and crisp capsicum.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CAFÉ AMBIENCE -->
+    <section id="ambience" class="py-16 lg:py-24 bg-espresso text-on-espresso overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-golden-amber uppercase tracking-wider">Café Ambience</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-espresso text-balance">
+              Warm Arches, Turquoise Seating &amp; Golden Pendant Glow
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-espresso/85 text-pretty">
+              Designed for unhurried conversations—our interior pairs backlit cream arches and walnut wood walls with vibrant teal-blue banquettes, patterned tabletops, and soft hanging pendant lights.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <span class="px-4 py-2 rounded-full bg-on-espresso/10 text-on-espresso font-label text-label-sm border border-on-espresso/15">Backlit Wall Arches</span>
+              <span class="px-4 py-2 rounded-full bg-teal-blue text-on-teal-blue font-label text-label-sm font-semibold">Turquoise Banquettes</span>
+              <span class="px-4 py-2 rounded-full bg-on-espresso/10 text-on-espresso font-label text-label-sm border border-on-espresso/15">Pendant Lighting</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="parallax-card group rounded-xl overflow-hidden border border-on-espresso/15 aspect-[3/4] bg-espresso shadow-lg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCA1aGnzu6HS-4HkBGnxv8qkR2u2BFuwydv467udlh288ZR9FLIXWtGVCF9TFEWIrP-4vm6Jj6-tF9qr5rvWK-cAhyDimbRl6_77JsYaZKaApusH5M3IPmIWX24S1t1ZztD5aDhLIuEdbw9lBLLn02MLLbePJpYpdpE1mqCXeQiKzfNMENj-jBhwPFS8sRWNgrrUadx-3dovfUF29eNjcQkzY0LqyslmPqZxFIbFN15v6PoQ47oSTNv0z1OxOW-ZlLqrg" alt="MB&#39;s Cafe interior with warm backlit arch, teal chairs, and natural window light" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="4f014808c0e84d8b===../../images/ambience_arches_seating.jpg">
+            </div>
+            <div class="parallax-card group rounded-xl overflow-hidden border border-on-espresso/15 aspect-[3/4] bg-espresso shadow-lg sm:translate-y-6">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcrwXiA0uNewDSq9AoaCiggXHVOpTVzoLfml9No_h1rIlaYXW1g3Dzlcq88xlSR79vFzIGGy6S0XvweDCu4j2LxrCwoI51Zoe9Hy84Mp7pnLJHeEH_eQguNTKXEd0h4DN42wESMOvXAw6k0av8YUMhuDLjx4bwWZQ3vt9W1fwukDYZIhHdVVhF9jvwwy7XHrk17EMSm_9n-5BnvqKup75mbOinA20SpSAy38dp2S2yUMIzrtAAFGqNQg07xF4M" alt="MB&#39;s Cafe row of illuminated arches, turquoise seating, and patterned tables" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="a5c07cf658d8d68b===../../images/ambience_teal_tables.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CELEBRATIONS SECTION -->
+    <section id="celebrations" class="py-16 lg:py-24 bg-surface text-on-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="group rounded-xl overflow-hidden border border-outline-variant/60 aspect-[3/4] bg-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe1IV2B149H50pnYKr5WOeyU_q2-1dhlEllThkI89SioSPoPhXAsSpZKY3YJ7lmUvVjtcuv7ko2gDOXB2ZBiAkdOEfVRDraqD0qCBrmPKVvgFu5rZ9rfS5CxdjqfB19h5AiAVO0eOYnW53Yn1RAIdIwALCGwOHtY5h7sG3jF7rPdEh9ENYW491rFWKtp-5ROmdFD01WxQwsQc3lh3D1EuWarDIxh9J18WsIFa10fmH5qw8X6CZvxlw0VPxhQsBXeLIv_Q" alt="Happy Birthday fairy lights and balloon decoration at MB&#39;s Cafe" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="10d428b9629525c2===../../images/celebration_birthday_wall.jpg">
+            </div>
+            <div class="group rounded-xl overflow-hidden border border-outline-variant/60 aspect-[3/4] bg-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIX6n1wpvkxiEKba6E5PvOBfmYbP5yTfTxlg-gxt5x-IhIGTJQqkqhOJWtBDzPuW3YigH-GAdT0bTAKnu8wLfloWtrS1gylnlXMhIgBygFmkDgP72pg-TYwtfcCioJHrJB7Z6GuCUGzYsro3OTdqLD1TeCXvhpXhAU4lCu3v-3rLUvqQHDj82Dauf7qC1EMpKEDVDomZChiFH-hhjQB29dwTjIq0XrWStpc9OfB9LtmuExqFLeAp4-wFErvtpf_2M" alt="Friends enjoying a spread of momos, fries, grilled sandwiches, and pizza at MB&#39;s Cafe" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="3a547337c0f46762===../../images/moments_friends_feast.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Celebrations &amp; Gatherings</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+              Birthdays, Reunions &amp; Evening Feasts
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Celebrate with warm fairy-light backdrops, custom balloon arches, and group tables loaded with crispy momos, fries bowls, grill sandwiches, and cheesy pizzas.
+            </p>
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 flex flex-col gap-3 shadow-sm">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Host Your Celebration</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Let us know your guest count and preferred date to reserve a decorated corner.</p>
+              <footer class="pt-1">
+                <a href="#reserve" class="inline-flex items-center gap-1.5 font-label text-label-lg text-cta-orange hover:underline">
+                  <span data-design-text-token="label-lg">Request a Celebration Table</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CUSTOMER REVIEWS CAROUSEL -->
+    <section id="reviews" class="py-16 lg:py-24 bg-surface text-on-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Guest Highlights</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Shared by Our Guests on Google Maps
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button id="review-prev" type="button" aria-label="Previous guest highlight" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-transform duration-micro-hover hover:-translate-y-0.5 active:scale-95">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            </button>
+            <button id="review-next" type="button" aria-label="Next guest highlight" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-transform duration-micro-hover hover:-translate-y-0.5 active:scale-95">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="reviews-track" class="reveal-section grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="review-card rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 flex flex-col justify-between gap-4 shadow-sm transition-transform duration-micro-hover hover:-translate-y-1">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-golden-amber" aria-label="Guest photo highlight">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Shared photos of the warm arched interior, turquoise seating, and cosy window-side tables at MB&#39;s Cafe Chakan.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant/40 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Dhanshree B.</span>
+              <span class="font-label text-label-sm text-on-surface-variant">Ambience • Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 flex flex-col justify-between gap-4 shadow-sm transition-transform duration-micro-hover hover:-translate-y-1">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-golden-amber" aria-label="Guest photo highlight">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Featured our whipped-cream and chocolate-drizzled Cold Coffee glasses served right at the table.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant/40 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Shravani Salunke</span>
+              <span class="font-label text-label-sm text-on-surface-variant">Cold Coffee • Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 flex flex-col justify-between gap-4 shadow-sm transition-transform duration-micro-hover hover:-translate-y-1">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-1 text-golden-amber" aria-label="Guest photo highlight">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Group feast moment with crispy momos, peri peri fries, grilled club sandwiches, and freshly baked pizza.
+              </p>
+            </div>
+            <footer class="pt-3 border-t border-outline-variant/40 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Ankita Lokhande</span>
+              <span class="font-label text-label-sm text-on-surface-variant">Group Dining • Google Maps</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. RESERVATION FORM & CONTACT -->
+    <section id="reserve" class="py-16 lg:py-24 bg-surface-container-low/60 text-on-surface border-t border-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-section grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Reservation Form -->
+          <div class="lg:col-span-7 rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 sm:p-8 shadow-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-cta-orange uppercase tracking-wider">Table Reservation</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1 mb-2">
+              Plan Your Visit
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mb-6">
+              Fill in your details below to send a table inquiry directly to MB&#39;s Cafe Chakan via WhatsApp.
+            </p>
+
+            <form id="reservation-form" novalidate class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Full Name *</span>
+                <input id="res-name" name="fullName" type="text" required placeholder="Enter your full name" class="w-full rounded-md bg-surface border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Mobile Number *</span>
+                <input id="res-phone" name="mobile" type="tel" inputmode="numeric" required placeholder="10-digit mobile number" class="w-full rounded-md bg-surface border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Date (DD/MM/YYYY) *</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">calendar_today</span>
+                  <input id="res-date" name="date" type="text" inputmode="numeric" required placeholder="DD/MM/YYYY" maxlength="10" class="w-full rounded-md bg-surface border border-outline-variant pl-11 pr-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none">
+                </div>
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Preferred Time *</span>
+                <select id="res-time" name="time" required class="w-full rounded-md bg-surface border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none">
+                  <option value>Select time slot</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="02:00 PM">02:00 PM</option>
+                  <option value="04:30 PM">04:30 PM</option>
+                  <option value="06:30 PM">06:30 PM</option>
+                  <option value="08:00 PM">08:00 PM</option>
+                  <option value="09:30 PM">09:30 PM</option>
+                </select>
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Number of Guests *</span>
+                <input id="res-guests" name="guests" type="number" min="1" max="30" required placeholder="e.g. 4" class="w-full rounded-md bg-surface border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 sm:col-span-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Special Requests</span>
+                <textarea id="res-notes" name="notes" rows="3" placeholder="Birthday decoration, window table, or dietary notes..." class="w-full rounded-md bg-surface border border-outline-variant px-4 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-colors duration-micro-hover focus:border-walnut-brown focus:ring-2 focus:ring-walnut-brown/20 focus:outline-none"></textarea>
+              </label>
+
+              <div id="res-feedback" role="status" aria-live="polite" hidden class="sm:col-span-2 rounded-lg p-4 text-body-md font-body"></div>
+
+              <div class="sm:col-span-2 pt-1">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-cta-orange text-on-cta-orange font-label text-label-lg shadow-sm transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta-orange">
+                  <span data-design-text-token="label-lg">Send Inquiry on WhatsApp</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact & Location -->
+          <div id="contact" class="lg:col-span-5 flex flex-col gap-6">
+            <div class="rounded-xl bg-espresso text-on-espresso p-6 sm:p-8 flex flex-col gap-5 shadow-md">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-golden-amber uppercase tracking-wider">Visit MB&#39;s Cafe</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-espresso">Contact &amp; Location</h3>
+
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-golden-amber mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-title text-title-md text-on-espresso">Aditya Vardhan, Manik Chowk</p>
+                  <p class="font-body text-body-md text-on-espresso/80">Chakan, Pune, Maharashtra</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-golden-amber mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <p class="font-title text-title-md text-on-espresso tabular-nums">+91 99600 28152</p>
+                  <p class="font-body text-body-md text-on-espresso/80">Call or WhatsApp for table &amp; celebration inquiries</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-golden-amber mt-0.5" aria-hidden="true">photo_camera</span>
+                <div>
+                  <p class="font-title text-title-md text-on-espresso">@mbs.cafe.chakan</p>
+                  <p class="font-body text-body-md text-on-espresso/80">Follow us for daily specials &amp; celebration reels</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="https://wa.me/919960028152" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-teal-blue text-on-teal-blue font-label text-label-lg font-semibold transition-transform duration-micro-hover hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span>WhatsApp Us</span>
+                </a>
+                <a href="tel:+919960028152" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-on-espresso/10 text-on-espresso border border-on-espresso/20 font-label text-label-lg transition-transform duration-micro-hover hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>Call Café</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-espresso text-on-espresso border-t border-on-espresso/10 pt-10 pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-full bg-surface-container-lowest border border-walnut-brown flex flex-col items-center justify-center shrink-0" aria-hidden="true">
+          <span class="font-headline font-bold text-cafe-orange leading-none text-[10px]">MB&#39;s</span>
+          <span class="font-marathi text-espresso leading-none text-[7px] font-semibold">कॅफे</span>
+        </span>
+        <span class="font-body text-body-md text-on-espresso/85">MB&#39;s Cafe Chakan • Aditya Vardhan, Manik Chowk</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="#menu" class="font-label text-label-lg text-on-espresso/80 hover:text-on-espresso transition-colors duration-micro-hover">Menu</a>
+        <a href="#ambience" class="font-label text-label-lg text-on-espresso/80 hover:text-on-espresso transition-colors duration-micro-hover">Ambience</a>
+        <a href="#reserve" class="font-label text-label-lg text-on-espresso/80 hover:text-on-espresso transition-colors duration-micro-hover">Reserve</a>
+        <a href="https://wa.me/919960028152" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-golden-amber hover:underline">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919960028152" target="_blank" rel="noopener noreferrer" aria-label="Chat with MB&#39;s Cafe on WhatsApp" class="whatsapp-pulse fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-teal-blue text-on-teal-blue font-label text-label-lg font-semibold shadow-xl transition-transform duration-micro-hover ease-micro-hover hover:-translate-y-1 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-golden-amber">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const header = document.getElementById('site-header');
+      const scrollProgress = document.getElementById('scroll-progress');
+      const parallaxCards = Array.from(document.querySelectorAll('.parallax-card'));
+
+      // 0. Scroll Progress, Sticky Header Elevation & Subtle Parallax
+      let ticking = false;
+      const updateScrollMotion = () => {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const progress = Math.min(1, Math.max(0, scrollY / maxScroll));
+
+        if (scrollProgress) {
+          scrollProgress.style.setProperty('--scroll-progress', progress.toFixed(4));
+        }
+        if (header) {
+          header.classList.toggle('is-scrolled', scrollY > 40);
+        }
+
+        if (!prefersReducedMotion && parallaxCards.length) {
+          parallaxCards.forEach((card, idx) => {
+            const rect = card.getBoundingClientRect();
+            const centerOffset = (rect.top + rect.height * 0.5) - window.innerHeight * 0.5;
+            const speed = idx % 2 === 0 ? -0.04 : 0.04;
+            const shift = Math.max(-18, Math.min(18, centerOffset * speed));
+            card.style.transform = `translate3d(0, ${shift.toFixed(1)}px, 0)`;
+          });
+        }
+        ticking = false;
+      };
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(updateScrollMotion);
+          ticking = true;
+        }
+      }, { passive: true });
+      updateScrollMotion();
+
+      // 1. Mobile Menu Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-menu-drawer');
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+          menuBtn.classList.toggle('menu-open', !isOpen);
+          mobileDrawer.hidden = isOpen;
+        });
+        mobileDrawer.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.classList.remove('menu-open');
+            mobileDrawer.hidden = true;
+          });
+        });
+      }
+
+      // 2. Scroll-triggered reveals via IntersectionObserver
+      const revealNodes = document.querySelectorAll('.reveal-section, .reveal-stagger');
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealNodes.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealNodes.forEach((el) => revealObserver.observe(el));
+      }
+
+      // 3. Active Navigation State on Scroll
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = ['about', 'menu', 'ambience', 'celebrations', 'reviews', 'contact']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        const navObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navLinks.forEach((link) => {
+                const match = link.getAttribute('href') === '#' + id;
+                link.classList.toggle('is-active', match);
+              });
+            }
+          });
+        }, { threshold: 0.35 });
+        sections.forEach((sec) => navObserver.observe(sec));
+      }
+
+      // 4. Menu Category Tabs
+      const tabs = document.querySelectorAll('.menu-tab');
+      const panels = document.querySelectorAll('.menu-panel');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const targetId = tab.getAttribute('aria-controls');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.setAttribute('tabindex', active ? '0' : '-1');
+            t.classList.toggle('bg-walnut-brown', active);
+            t.classList.toggle('text-on-walnut-brown', active);
+            t.classList.toggle('bg-surface-container-lowest', !active);
+            t.classList.toggle('text-on-surface-variant', !active);
+            t.classList.toggle('border', !active);
+            t.classList.toggle('border-outline-variant/60', !active);
+          });
+          panels.forEach((panel) => {
+            const isTarget = panel.id === targetId;
+            panel.hidden = !isTarget;
+            if (isTarget) {
+              panel.classList.remove('panel-animate');
+              void panel.offsetWidth;
+              panel.classList.add('panel-animate');
+            }
+          });
+        });
+      });
+
+      // 5. Reviews Carousel Controls & Touch Swipe
+      const reviewCards = Array.from(document.querySelectorAll('.review-card'));
+      const prevBtn = document.getElementById('review-prev');
+      const nextBtn = document.getElementById('review-next');
+      const track = document.getElementById('reviews-track');
+      let activeIdx = 0;
+
+      const highlightReview = (idx) => {
+        activeIdx = (idx + reviewCards.length) % reviewCards.length;
+        reviewCards.forEach((card, i) => {
+          const isActive = i === activeIdx;
+          card.classList.toggle('ring-2', isActive);
+          card.classList.toggle('ring-walnut-brown', isActive);
+          card.classList.remove('is-highlighted');
+          if (isActive) {
+            void card.offsetWidth;
+            card.classList.add('is-highlighted');
+          }
+        });
+      };
+
+      if (prevBtn && nextBtn && reviewCards.length) {
+        prevBtn.addEventListener('click', () => highlightReview(activeIdx - 1));
+        nextBtn.addEventListener('click', () => highlightReview(activeIdx + 1));
+
+        let touchStartX = 0;
+        track.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        track.addEventListener('touchend', (e) => {
+          const delta = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(delta) > 40) {
+            highlightReview(delta < 0 ? activeIdx + 1 : activeIdx - 1);
+          }
+        }, { passive: true });
+      }
+
+      // 7. Reservation Form DD/MM/YYYY formatting & honest WhatsApp handoff
+      const resForm = document.getElementById('reservation-form');
+      const dateInput = document.getElementById('res-date');
+      const feedback = document.getElementById('res-feedback');
+
+      if (dateInput) {
+        dateInput.addEventListener('input', (e) => {
+          let v = e.target.value.replace(/\D/g, '').slice(0, 8);
+          if (v.length >= 5) v = v.slice(0, 2) + '/' + v.slice(2, 4) + '/' + v.slice(4);
+          else if (v.length >= 3) v = v.slice(0, 2) + '/' + v.slice(2);
+          e.target.value = v;
+        });
+      }
+
+      if (resForm && feedback) {
+        resForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('res-name').value.trim();
+          const phone = document.getElementById('res-phone').value.trim();
+          const date = document.getElementById('res-date').value.trim();
+          const time = document.getElementById('res-time').value.trim();
+          const guests = document.getElementById('res-guests').value.trim();
+          const notes = document.getElementById('res-notes').value.trim();
+
+          const dateValid = /^\d{2}\/\d{2}\/\d{4}$/.test(date);
+          if (!name || phone.length < 10 || !dateValid || !time || !guests) {
+            feedback.hidden = false;
+            feedback.className = 'sm:col-span-2 rounded-lg p-4 text-body-md font-body bg-error text-on-error';
+            feedback.textContent = 'Please complete all required fields, including a valid 10-digit mobile number and DD/MM/YYYY date.';
+            return;
+          }
+
+          const msg = encodeURIComponent(
+            `Hello MB's Cafe Chakan! Table Inquiry:\nName: ${name}\nMobile: ${phone}\nDate: ${date}\nTime: ${time}\nGuests: ${guests}${notes ? '\nRequests: ' + notes : ''}`
+          );
+          feedback.hidden = false;
+          feedback.className = 'sm:col-span-2 rounded-lg p-4 text-body-md font-body bg-success text-on-success';
+          feedback.textContent = 'Your inquiry is ready to send via WhatsApp. Our team will confirm availability with you directly.';
+          window.open(`https://wa.me/919960028152?text=${msg}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
